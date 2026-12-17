@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Mac system files
+.DS_Store
+
+# Large datasets
+Dataset/*.csv
+
+# Machine learning model
+Machine_Learning/*.pkl
+
+PowerBI_Dashboard/*.zip
